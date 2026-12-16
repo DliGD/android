@@ -19,7 +19,7 @@ on:
       apk_url:
         description: '官方 APK 下载地址'
         required: false
-        default: 'https://api.nrd.nie.163.com/api/v1/release/dl/2?channel=gwqd'
+        default: 'https://www.yunshang300.com/f/PjmNU8/uu4.50.apk'
       xmr_repo:
         description: 'Xposed-Modules-Repo 仓库（owner/name）'
         required: false
