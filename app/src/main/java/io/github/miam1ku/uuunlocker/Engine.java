@@ -30,7 +30,7 @@ final class Engine {
         if (!STARTED.compareAndSet(false, true)) {
             return;
         }
-        StartupNotice.install(mod);
+        // StartupNotice.install(mod);
         Thread t = new Thread(() -> {
             try {
                 run(mod, cl, ai);
@@ -86,7 +86,7 @@ final class Engine {
 
         if (ctx != null) {
             Cache.save(ctx, versionCode, roles);
-            toast(ctx, "UU远程会员已解锁（2099-12-31）");
+            // toast(ctx, "UU远程会员已解锁（2099-12-31）");
         } else {
             // Application 还没创建：等它出现后再写缓存（首次启动免扫描的关键）
             final Roles toSave = roles;
@@ -94,7 +94,7 @@ final class Engine {
                 Context late = waitApplication(20000L);
                 if (late != null) {
                     Cache.save(late, versionCode, toSave);
-                    toast(late, "UU远程会员已解锁（2099-12-31）");
+                    // toast(late, "UU远程会员已解锁（2099-12-31）");
                 }
             }, "uu-unlock-cache");
             saver.setDaemon(true);
