@@ -57,6 +57,11 @@ jobs:
           java-version: '21'
           cache: gradle
 
+      - name: 设置 Gradle 执行权限
+        run: |
+          chmod +x gradlew
+          find scripts -type f -name "*.sh" -exec chmod +x {} \;
+        
       - name: 编译模块
         run: |
           ARGS=()
